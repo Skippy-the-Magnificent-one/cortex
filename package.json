@@ -1,0 +1,16 @@
+{
+  "name": "cortex",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "bun run --filter '*' dev",
+    "dev:api": "bun run --filter @cortex/api dev",
+    "dev:web": "bun run --filter @cortex/web dev",
+    "dev:worker": "bun run --filter @cortex/worker dev",
+    "build": "bun run --filter '*' build",
+    "check": "biome check .",
+    "check:fix": "biome check --fix .",
+    "db:generate": "bun run --filter @cortex/api db:generate",
+    "db:migrate": "bun run --filter @cortex/api db:migrate"
+  }
+}
